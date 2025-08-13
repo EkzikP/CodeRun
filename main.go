@@ -1,0 +1,14 @@
+package main
+
+import "CodeRun/CodeRun"
+
+func main() {
+	// 1. Средний элемент
+	//	CodeRun.MedianElement()
+
+	// 2. Самый дешевый путь
+	//	CodeRun.LeastExpensive()
+
+	// 3. Вывести маршрут максимальной стоимости
+	CodeRun.MaxRoute()
+}
