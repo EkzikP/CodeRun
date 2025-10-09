@@ -10,5 +10,11 @@ func main() {
 	//	CodeRun.LeastExpensive()
 
 	// 3. Вывести маршрут максимальной стоимости
-	CodeRun.MaxRoute()
+	//CodeRun.MaxRoute()
+
+	// 4. Ход конём
+	// CodeRun.KnightMove()
+
+	//5. Кафе
+	CodeRun.Kafe()
 }
