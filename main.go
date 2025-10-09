@@ -16,5 +16,8 @@ func main() {
 	// CodeRun.KnightMove()
 
 	//5. Кафе
-	CodeRun.Kafe()
+	//CodeRun.Kafe()
+
+	//6. НОП с восстановлением ответа
+	CodeRun.Sequence()
 }
