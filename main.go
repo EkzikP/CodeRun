@@ -19,5 +19,8 @@ func main() {
 	//CodeRun.Kafe()
 
 	//6. НОП с восстановлением ответа
-	CodeRun.Sequence()
+	//CodeRun.Sequence()
+
+	//7. Поиск в глубину
+	CodeRun.DepthSearch()
 }
